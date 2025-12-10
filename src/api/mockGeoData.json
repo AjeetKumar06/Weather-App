@@ -1,0 +1,13 @@
+{
+   "current": {
+      "temp": 30,
+      "weather": [{ "main": "Sunny" }],
+      "humidity": 40
+   },
+   "forecast": {
+      "list": [
+         { "dt_txt": "2025-12-02 12:00:00", "main": { "temp": 30 } },
+         { "dt_txt": "2025-12-02 15:00:00", "main": { "temp": 31 } }
+      ]
+   }
+}

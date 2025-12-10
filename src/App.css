@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500&display=swap');
+
+body {
+   font-size: 1rem;
+   font-family: "Poppins", sans-serif;
+   background: #fff;
+}
+
+.bg_weather {
+   position: absolute;
+   inset: 0;
+}
+
+/* Header css */
+.header {
+   margin-block: 1.25rem 1.5rem;
+   justify-content: space-between;
+}
+
+.header img {
+   max-width: 4rem;
+}
+
+.logoText {
+   font-weight: 700;
+   font-size: 1.4rem;
+   text-transform: uppercase;
+   color: #4793FF;
+}
+
+.search_wrap {
+   position: relative;
+   display: flex;
+   align-items: center;
+   max-width: 300px;
+   height: 46px;
+   padding-inline: 0.8em;
+   border-radius: 30px;
+   background: #eee;
+}
+
+.search_wrap .css-12ekd7n-control {
+   box-shadow: none !important;
+}
+
+.search_wrap input:is(:focus-visible, :focus, :active) {
+   outline: none;
+   border: none;
+}
+
+/* tab css */
+.navigation {
+   display: flex;
+   gap: 15px;
+}
+
+.tabsLink {
+   padding: 10px 1rem;
+
+   color: #000;
+   font-size: 1rem;
+   background: #FFF;
+
+   border: none;
+   border-radius: 8px;
+   box-shadow: 0 4px 20px -2px rgba(180, 180, 180, 0.5);
+   cursor: pointer;
+}
+
+.tabsLink.active {
+   color: #FFF;
+   background: #4793FF;
+}
+
+.item {
+   display: none;
+
+   &.active {
+      display: block;
+      width: 100%;
+   }
+}
+
+.inputSearch {
+   width: 300px;
+}
+
+/* CurrentWeatherDescription.module css */
+.currentWidgetDescription {
+   padding: 30px 0px 30px 40px;
+
+   flex: 0 1 80%;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+
+   background: #FFFFFF;
+   background-image: url('./img/weather-desc.png');
+   background-repeat: no-repeat;
+   background-position: top right;
+   box-shadow: 2px 5px 25px -3px rgba(180, 180, 180, 0.5);
+   border-radius: 20px;
+}
+
+.line {
+   display: flex;
+   align-items: center;
+   gap: 25px;
+}
+
+.icon {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+   width: 38px;
+   height: 38px;
+
+   background: #FFFFFF;
+   border-radius: 50%;
+   box-shadow: 1px 4px 10px -1px rgba(71, 147, 255, 0.2);
+}
+
+.name {
+   font-size: 14px;
+   line-height: 121%;
+   color: #939CB0;
+}
+
+.text {
+   font-size: 14px;
+   line-height: 121%;
+   color: #000000;
+}
+
+/* CurrentWeather.module css */
+
+.currentWidget {
+   flex: 0 1 20%;
+   display: inline-block;
+   padding: 20px;
+
+   cursor: pointer;
+
+   background: #FFFFFF;
+   box-shadow: 2px 5px 25px rgba(180, 180, 180, 0.5);
+   border-radius: 20px;
+
+   transition: box-shadow .3s ease;
+}
+
+.wrapperTop {
+   margin: 0px 0px 30px 0px;
+
+   display: flex;
+   align-items: center;
+   gap: 65px;
+}
+
+.temp {
+   font-weight: 500;
+   font-size: 96px;
+   line-height: 115%;
+   color: #4793FF;
+}
+
+.day {
+   font-size: 40px;
+   line-height: 123%;
+   color: #000000;
+   font-weight: 500;
+}
+
+.city {
+   font-size: 25px;
+   line-height: 120%;
+   color: #939CB0;
+}
+
+/* Frodcast css */
+.widgetForecast {
+   padding: 1.25rem;
+   box-shadow: 2px 5px 25px -3px rgba(180, 180, 180, 0.5);
+   border-radius: 0px 0px 20px 20px;
+}
+
+.widgetItem {
+   padding: 11px 0px 11px 11px;
+   background: rgba(71, 147, 255, 0.2);
+   border-radius: 10px;
+   margin-bottom: 0.5rem;
+}
+
+.icon img {
+   width: 2.5rem;
+   aspect-ratio: 1/1;
+}
+
+.max {
+   font-weight: 500;
+   font-size: 18px;
+}
+
+.min {
+   color: #939CB0;
+}
+
+.description {
+   font-size: 0.9rem;
+   color: #939CB0;
+}
